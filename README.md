@@ -4,11 +4,11 @@
 
 **Remake The World Over Again — move fast and fix things.**
 
-![URP epic banner](assets/urp-banner.svg)
+![URP epic banner](assets/urp-seal-official.png)
 
 | Action Seal | Trust Seal | Doctrine Seal |
 |---|---|---|
-| ![Gear seal](assets/gear.svg) | ![Handshake seal](assets/handshake.svg) | ![Shield seal](assets/shield.svg) |
+| ![Gear seal](assets/urp-seal-action.png) | ![Handshake seal](assets/urp-seal-official.png) | ![Shield seal](assets/urp-seal-pillars.png) |
 | Gear, leaf, hammer | Service · Truth · Durability | Tabula Rasa shield |
 
 ## Age of Empathy
