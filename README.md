@@ -6,9 +6,9 @@
 
 ![URP epic banner](assets/urp-homepage-art.webp)
 
-| Action Seal | Trust Seal | Doctrine Seal |
+| Seal of Action | Official Seal | Seal of the Pillars |
 |---|---|---|
-| ![Gear seal](assets/urp-seal-action.png) | ![Handshake seal](assets/urp-seal-official.png) | ![Shield seal](assets/urp-seal-pillars.png) |
+| ![Gear seal](assets/urp-seal-of-action.png) | ![Handshake seal](assets/urp-official-seal.png) | ![Shield seal](assets/urp-seal-of-the-pillars.png) |
 | Gear, leaf, hammer | Service · Truth · Durability | Tabula Rasa shield |
 
 ## Age of Empathy
