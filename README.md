@@ -4,7 +4,7 @@
 
 **Remake The World Over Again — move fast and fix things.**
 
-![URP epic banner](assets/urp-seal-official.png)
+![URP epic banner](assets/urp-homepage-art.webp)
 
 | Action Seal | Trust Seal | Doctrine Seal |
 |---|---|---|
